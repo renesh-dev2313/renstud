@@ -1,1 +1,52 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RENSTUD | AI Voice Platform</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b1020;color:#fff;font-family:Arial,sans-serif}
+.sidebar{width:230px;height:100vh;position:fixed;background:#11182b;padding:25px}
+.logo{font-size:25px;font-weight:bold;color:#a78bfa;margin-bottom:45px}
+.menu{display:block;padding:14px;color:#aab3c9;text-decoration:none;border-radius:9px;margin:7px 0}
+.menu:hover,.active{background:#252d47;color:white}
+main{margin-left:230px;padding:35px}
+h1{font-size:30px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.card{background:#151e33;padding:25px;border-radius:14px;border:1px solid #29344e}
+.card h2{color:#a78bfa}
+.muted{color:#9aa6c0}
+button{background:#7958e8;color:white;border:0;padding:13px 20px;border-radius:9px;cursor:pointer}
+@media(max-width:700px){.sidebar{width:100%;height:auto;position:relative}.cards{grid-template-columns:1fr}main{margin:0}}
+</style>
+</head>
+<body>
+<aside class="sidebar">
+<div class="logo">RENSTUD.</div>
+<a class="menu active" href="#">Dashboard</a>
+<a class="menu" href="#">AI Employees</a>
+<a class="menu" href="#">Campaigns</a>
+<a class="menu" href="#">Leads</a>
+<a class="menu" href="#">Call History</a>
+<a class="menu" href="#">Analytics</a>
+<a class="menu" href="#">Settings</a>
+</aside>
+<main>
+<p class="muted">WORKSPACE / OVERVIEW</p>
+<h1>Welcome to RENSTUD</h1>
+<p class="muted">Your AI voice agent command centre.</p>
+<button onclick="alert('Welcome to RENSTUD!')">Get Started</button>
+<div class="cards">
+<div class="card"><p class="muted">AI EMPLOYEES</p><h2>0</h2><p class="muted">Created agents</p></div>
+<div class="card"><p class="muted">TOTAL CALLS</p><h2>0</h2><p class="muted">Recorded conversations</p></div>
+<div class="card"><p class="muted">ACTIVE CAMPAIGNS</p><h2>0</h2><p class="muted">Running campaigns</p></div>
+</div>
+<div class="card" style="margin-top:25px">
+<h2>Get started with AI calling</h2>
+<p class="muted">Create your first AI employee and configure its conversation workflow.</p>
+<button onclick="alert('AI Employee setup coming next!')">Create AI Employee</button>
+</div>
+</main>
+</body>
+</html>
